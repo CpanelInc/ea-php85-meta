@@ -11,7 +11,7 @@
 
 Summary:       Package that installs PHP 8.5
 Name:          %scl_name
-Version:       8.5.13
+Version:       8.5.14
 Vendor:        cPanel, Inc.
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4590 for more details
 %define        release_prefix 1
@@ -178,6 +178,9 @@ mkdir -p %{buildroot}/opt/cpanel/%{scl}/root/usr/share/locale
 %{_root_sysconfdir}/rpm/macros.%{scl_name_base}-scldevel
 
 %changelog
+* Wed Dec 16 2026 Cory McIntire <cory.mcintire@webpros.com> - 8.5.14-1
+- EA-13707: Update ea-php85 from v8.5.13 to v8.5.14
+
 * Mon Nov 16 2026 Cory McIntire <cory.mcintire@webpros.com> - 8.5.13-1
 - EA-13662: Update ea-php85 from v8.5.12 to v8.5.13
 
